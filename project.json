@@ -1,6 +1,10 @@
 {
-  "input": "src",
+  "name": "无需魔法🛠一键生成 PPT",
+  "description": "AI 全流程极速产出高级感演示文稿",
+  "version": "0.0.1",
   "main": "main",
+  "input": "src",
+  "output": "out",
   "schema": {
     "url": "https://cleword.cn/modelling/surfer/schema"
   },
@@ -8,8 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "version": "0.0.1",
-  "output": "out",
-  "name": "Tome.AI 一句话生成 PPT",
-  "description": ""
+  "cover": "https://static.cleword.cn/uploads/5895f0c1/59vyWvcB8s5RjWtmVA6GA.webp.png"
 }
