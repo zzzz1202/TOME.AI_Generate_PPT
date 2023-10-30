@@ -94,84 +94,25 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:  
-      - 进入 Tome 的个人主页，有几个新手需要关注的地方👇
+      - 进入 Gamma 的制作界面，直接选择【演示文稿】制作👇
 
   - 图片: 
-      地址: https://res.pandateacher.com/NSB9SDOB1684229701762.png    
-  - 旁白: 可点击放大图片查看标注
+      地址: https://res.pandateacher.com/HPFGSD1F1698649693151.png  
 
   - 发言:
       谁: 吴枫
       说:  
-      - 即**免费用量**显示、**最近编辑**与**创建按钮**，点击**Create**(创建)进入 PPT 编辑界面，你会看到它是**黑色**的👇
+      - 接下来你会看到的是 **AI** **交互**界面，它会根据你想要的主题，为你提供内容大纲👇
   - 图片: 
-      地址: https://res.pandateacher.com/23G7UD3J1684230553514.png
+      地址: https://res.pandateacher.com/UESAWEDR1698649880122.png
 
   - 发言:
       谁: 吴枫
       说:  
-      - 网页下方是**提示栏**，在这里输入 **PPT** **关键词**，AI 将围绕关键词生成 PPT👇
-
+      - 当然这只是建议，你可以根据自己的想法**对大纲进行修改**，或让它为你**重新生成**👇
   - 图片: 
-      地址: https://res.pandateacher.com/SQXLSQVD1684304197044.png
-
-
-  - 发言:
-      谁: 吴枫
-      说:  
-      - 网页左侧是**大纲**，你可以在这里逐页切换、查看 PPT👇
-  - 图片: 
-      地址: https://res.pandateacher.com/SJ5RSKLD1684143237773.gif
-
-  - 发言:
-      谁: 吴枫
-      说:  
-      - 网页右侧是**工具栏**，你可以通过它给 PPT 添加**文字、表格、图片**，或者录制**语音旁白**、修改 **PPT** **颜色**。
-  - 图片: 
-      地址: https://res.pandateacher.com/J4LCLN9J1684143591612.gif
-
-  - 发言:
-      谁: 吴枫
-      说:  
-      - 至于具体如何操作，我们一般在添加图片时采用【拖动】的方式👇还可以针对图片进行各项配置。
-  - 图片: 
-      地址: https://res.pandateacher.com/7CZ3DE3J1684231145420.gif
-
-  - 发言:
-      谁: 吴枫
-      说:  
-      - 当然你还可以通过**拖动**的方式，**将这些元素放置到你想要的任何位置**👇
-  - 图片: 
-      地址: https://res.pandateacher.com/KHJF8SW11684231368075.gif
-
-  - 发言:
-      谁: 吴枫
-      说:  
-      - 在调整 PPT 时想要删减元素，可以**右键点击**对应元素，点击 **Delete**(删除)。
-  - 图片: 
-      地址: https://res.pandateacher.com/GO3JO4UX1684231745866.png
-  - 发言:
-      谁: 吴枫
-      说:  
-      - 如果要修改 PPT 颜色，点击调色盘即可，需要重点区分一下【Tome】和【Page】👇
-  - 图片: 
-      地址: https://res.pandateacher.com/QVMWYWHR1684232763999.png
-  - 发言:
-      谁: 吴枫
-      说:  
-      - 或许结合下面的动图理解，会更加清晰二者的区别👇      
-  - 图片: #tome和page的区别
-      地址: https://res.pandateacher.com/X42JWIVQ1684232544522.gif
-  - 发言:
-      谁: 吴枫
-      说:  
-      - 设定【Tome】的颜色后，**再添加** **PPT** 就会**默认**为该颜色，而【Page】只负责**单页** PPT 的色彩。
-      - 当然，色彩一定不止它所提供的这些，在颜色的配置界面中还有**更多的色彩知识**等着你去探索。
-      - 网页的右上角是**多功能模块**，能查看他人对 PPT 的**评论、分享**，还可以**导出、演示** PPT👇
-  - 图片: 
-      地址: https://res.pandateacher.com/DEFNHCDB1684233840584.png
-
-      
+      地址: https://res.pandateacher.com/RH3VGWWO1698650140250.png
+  - 旁白: 确认无误后，点击【继续】即可
   - 大纲:
       标题: 3. 智能生成
       等级: 2   
