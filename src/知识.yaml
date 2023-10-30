@@ -117,10 +117,18 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:  
-      - 在生成内容之前，选择一个你喜欢的 PPT **主题**👇
+      - 在生成内容之前，选择一个你喜欢的 PPT **主题**👇然后点击【继续】即可开始生成。
 
   - 图片: 
-      地址: https://static.cleword.cn/uploads/5895f0c1/pR_azy06d4XrNWmYIhIGD.webp.gif
+      地址: https://res.pandateacher.com/NGRY23G31698652393138.png
+    
+  - 发言:
+      谁: 吴枫
+      说:  
+      - 然后你会看到 AI 飞速地展开创作，别担心，如果有内容与你的想法不符，我们直接在现有的基础上**修改**即可。
+  - 图片: 
+      地址: https://res.pandateacher.com/729U1APC1698652366950.gif
+
   - 大纲:
       标题: 3. 智能生成
       等级: 2   
