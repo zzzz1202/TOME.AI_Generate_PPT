@@ -53,17 +53,16 @@ $schema: Dialog
       说:  
       - 点击👉<a href="https://gamma.app/"target="_blank"><strong><font color=0000FF>链接</strong></font></a>跳转到官网。
 
-  - 图片: 
-      地址: https://res.pandateacher.com/33TRMKMD1698648012987.png
+
 
   - 发言:
       谁: 吴枫
       说:  
-      - 可以通过两种方式进行**登录**，或点击下方【Create one】直接**注册**👇
+      - 可以直接登录，或者用邮箱**注册**一个账号👇
       
   - 图片: 
-      地址: https://res.pandateacher.com/2UNKRSYA1684228535346.png
-  - 旁白: 小 tips：新注册的账号官方会赠送免费使用额度，如果你使用 edu 教育邮箱注册，赠送的额度会更高
+      地址: https://res.pandateacher.com/33TRMKMD1698648012987.png
+  - 旁白: 小 tips：新注册的账号官方会赠送免费使用额度，如果你使用邀请链接，赠送的额度则会更高
   - 发言:
       谁: 吴枫
       说:  
