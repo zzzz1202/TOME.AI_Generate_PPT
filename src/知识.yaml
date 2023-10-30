@@ -113,6 +113,14 @@ $schema: Dialog
   - 图片: 
       地址: https://res.pandateacher.com/RH3VGWWO1698650140250.png
   - 旁白: 确认无误后，点击【继续】即可
+
+  - 发言:
+      谁: 吴枫
+      说:  
+      - 在生成内容之前，选择一个你喜欢的 PPT **主题**👇
+
+  - 图片: 
+      地址: https://static.cleword.cn/uploads/5895f0c1/pR_azy06d4XrNWmYIhIGD.webp.gif
   - 大纲:
       标题: 3. 智能生成
       等级: 2   
