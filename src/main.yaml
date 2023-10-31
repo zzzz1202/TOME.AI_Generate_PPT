@@ -85,12 +85,12 @@ $schema: Dialog
       说:
       - 基本操作你应该学会了吧？再教你更高级的用法。
 
-      - Gamma 可以根据**文稿大纲和内容**，来自动生成 PPT 以及配图。
+      - Gamma 可以根据现成的**文稿**、**PPT** 来自动生成 PPT 以及配图。
       
       - 点击网页**下方提示栏**，找到【Document to Presentation..】(文件到演示文稿...)
 
   - 图片:
-      地址: https://res.pandateacher.com/68UNZ1RO1684295706934.png
+      地址: https://res.pandateacher.com/5KGKNO911698749981399.gif
 
   - 发言:
       谁: 吴枫
