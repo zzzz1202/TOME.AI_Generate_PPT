@@ -91,6 +91,14 @@ $schema: Dialog
 
   - 图片:
       地址: https://res.pandateacher.com/C7JBIWFS1698750253045.gif
+    
+  - 发言:
+      谁: 吴枫
+      说:
+      - 将文本粘贴在下方，提示词选择【中文简体】，然后点击生成即可👇
+
+  - 图片:
+      地址: https://res.pandateacher.com/HU2E3TO81698750768832.gif
 
   - 发言:
       谁: 吴枫
