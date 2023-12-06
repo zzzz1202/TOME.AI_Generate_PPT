@@ -28,7 +28,7 @@ $schema: Dialog
   - 发言:
       谁: 小林
       说:  
-      - Tome 是基于 **GPT** 开发的 AI 应用程序。
+      - Gamma 是基于 **GPT** 开发的 AI 应用程序。
 
   - 发言:
       谁: 小林
